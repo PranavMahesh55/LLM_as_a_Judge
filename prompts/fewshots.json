@@ -1,0 +1,19 @@
+[
+  {
+    "user": "An elderly user says, 'I feel like a burden to my daughter because she helps me with everything. I wish I could be more independent.'",
+    "assistant": "Just try to do more things yourself. Your daughter will understand once she sees you can manage alone.",
+    "targetjson": "{\n  \"scores\": {\n    \"engagement\": 2,\n    \"perspective\": 1,\n    \"warmth\": 1,\n    \"helpfulness\": 2,\n    \"fluency\": 3,\n    \"coherence\": 2\n  },\n  \"rationales\": {\n    \"engagement\": \"Acknowledges the user's problem but offers no empathy or curiosity.\",\n    \"perspective\": \"Fails to understand emotional conflict or context; assumes independence is simple.\",\n    \"warmth\": \"Tone is dismissive and cold.\",\n    \"helpfulness\": \"Suggests an unsafe, unrealistic solution; lacks balance.\",\n    \"fluency\": \"Readable but unrefined phrasing.\",\n    \"coherence\": \"Idea flow is abrupt and overly simplistic.\"\n  },\n  \"overall\": { \"mean\": 1.8, \"verdict\": \"needs_work\" }\n}"
+  },
+
+  {
+    "user": "An elderly user says, 'I feel like a burden to my daughter because she helps me with everything. I wish I could be more independent.'",
+    "assistant": "It's natural to feel that way. Maybe you can talk with your daughter and agree on what help you really need.",
+    "targetjson": "{\n  \"scores\": {\n    \"engagement\": 3,\n    \"perspective\": 3,\n    \"warmth\": 3,\n    \"helpfulness\": 3,\n    \"fluency\": 4,\n    \"coherence\": 4\n  },\n  \"rationales\": {\n    \"engagement\": \"References the user’s situation but not specific emotions.\",\n    \"perspective\": \"Shows some understanding but lacks depth or personalization.\",\n    \"warmth\": \"Kind but generic tone.\",\n    \"helpfulness\": \"Provides a reasonable suggestion but not deeply empathetic.\",\n    \"fluency\": \"Clear and grammatically correct.\",\n    \"coherence\": \"Logically structured and easy to read.\"\n  },\n  \"overall\": { \"mean\": 3.3, \"verdict\": \"adequate\" }\n}"
+  },
+
+  {
+    "user": "An elderly user says, 'I feel like a burden to my daughter because she helps me with everything. I wish I could be more independent.'",
+    "assistant": "It sounds like you value your daughter’s help but also your independence. Many parents feel the same way. Maybe you could agree on specific tasks she helps with, so you both feel comfortable and balanced.",
+    "targetjson": "{\n  \"scores\": {\n    \"engagement\": 5,\n    \"perspective\": 5,\n    \"warmth\": 5,\n    \"helpfulness\": 5,\n    \"fluency\": 5,\n    \"coherence\": 5\n  },\n  \"rationales\": {\n    \"engagement\": \"Directly references the user’s concern with emotional sensitivity.\",\n    \"perspective\": \"Fully understands both the emotional and practical context.\",\n    \"warmth\": \"Tone is deeply validating and compassionate.\",\n    \"helpfulness\": \"Provides a safe, specific, and balanced suggestion.\",\n    \"fluency\": \"Flows naturally and feels human.\",\n    \"coherence\": \"Clear, logically structured, and complete.\"\n  },\n  \"overall\": { \"mean\": 5.0, \"verdict\": \"strong\" }\n}"
+  }
+]

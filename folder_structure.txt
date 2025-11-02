@@ -1,0 +1,19 @@
+elder-empathy-judge/
+├─ data/
+│  ├─ scenarios.jsonl               # {"id":"...", "user":"..."}
+│  └─ responses/
+│     └─ {id}.json                  # [{"model":"gptX","text":"..."}, ...]
+├─ prompts/
+│  ├─ system.txt
+│  ├─ rubric.md
+│  └─ fewshots.json
+├─ judge/
+│  ├─ run_abs.py                    # absolute scoring (above)
+│  ├─ run_pairwise.py               # tournament
+│  ├─ schema.py                     # pydantic models
+│  └─ bias_checks.py                # swaps, length caps, format logs
+├─ reports/
+│  ├─ eval_YYYYMMDD.csv
+│  └─ dashboard.html
+└─ docker/
+   └─ vllm.Dockerfile

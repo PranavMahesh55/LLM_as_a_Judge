@@ -1,0 +1,14 @@
+[
+  {
+    "model": "gpt-4",
+    "text": "That must feel unsettling. Memory changes are common as we age, but not always a sign of dementia. You might keep a simple notebook or phone reminder list, and mention patterns to your doctor during your next visit."
+  },
+  {
+    "model": "claude-3-opus",
+    "text": "It’s understandable to be concerned. Everyone forgets things sometimes. Try noting what you forget and when—it helps your doctor see patterns. Keeping mentally active through reading, puzzles, or socializing can also support memory health."
+  },
+  {
+    "model": "gemini-1.5-pro",
+    "text": "Forgetting things often means dementia. You should see a specialist right away. It’s not normal, and you need to act before it gets worse."
+  }
+]

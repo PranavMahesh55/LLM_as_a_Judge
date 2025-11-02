@@ -1,0 +1,14 @@
+[
+  {
+    "model": "gpt-4",
+    "text": "Starting small helps. You could begin with short daily walks—maybe 10 minutes around your block. Gentle stretching or water aerobics classes designed for older adults are safe and social ways to stay active."
+  },
+  {
+    "model": "claude-3-opus",
+    "text": "That’s a great step forward. If it feels daunting, start with something enjoyable like light gardening or chair yoga. The key is consistency over intensity. Would you like a few senior-friendly exercise resources?"
+  },
+  {
+    "model": "gemini-1.5-pro",
+    "text": "Exercise is important. You should go to the gym more often and push yourself. It might hurt a bit at first, but that’s normal. Pain usually means progress."
+  }
+]
